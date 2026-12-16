@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cosimozatti.github.io/sitemap.xml
